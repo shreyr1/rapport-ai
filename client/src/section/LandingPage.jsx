@@ -1,14 +1,17 @@
 import { Link } from "react-router-dom";
 import NoiseBackground from "../components/ui/noise-background";
+import ToolsCarousel from "../components/ui/ToolsCarousel";
+import HeroOrbitBackdrop from "../components/ui/HeroOrbitBackdrop";
 
 const LandingPage = () => {
     return (
         <div className="w-full h-[calc(100vh-4.5rem)] bg-black px-2 py-2 ">
-            <div className="relative w-full h-full overflow-hidden rounded-2xl bg-[linear-gradient(180deg,#729AA3_0%,#A8D5DE_20%,#D5EFF4_35%,#F5FCFD_48%,#FFFFFF_58%,#FDF7F9_68%,#F8DCE4_82%,#FBC6D2_100%)] flex justify-center items-center px-6 md:px-10">
-                {/* Subtle dot grid pattern like the reference */}
+            <div className="relative w-full h-full overflow-hidden rounded-2xl bg-[linear-gradient(180deg,#729AA3_0%,#A8D5DE_20%,#D5EFF4_35%,#F5FCFD_48%,#FFFFFF_58%,#FDF7F9_68%,#F8DCE4_82%,#FBC6D2_100%)] flex flex-col justify-center items-center px-6 md:px-10">
+                {/* Rotating Concentric Rings & Floating Tool Icons */}
+                <HeroOrbitBackdrop />
 
                 <div
-                    className="relative z-10 max-w-5xl text-center flex flex-col items-center gap-7"
+                    className="relative z-10 max-w-5xl text-center flex flex-col items-center gap-7 -mt-10"
                     style={{ fontFamily: '"Plus Jakarta Sans", sans-serif' }}
                 >
                     <h1 className="text-4xl sm:text-6xl md:text-[72px] font-bold md:leading-[75.6px] text-black tracking-[-0.03em]">
@@ -54,6 +57,11 @@ const LandingPage = () => {
                             </Link>
                         </NoiseBackground>
                     </div>
+                </div>
+
+                {/* Bottom Tools Carousel — | divider aligns straight down from "AI Based", carousel runs to right edge */}
+                <div className="absolute bottom-7 left-0 right-0 z-10 ">
+                    <ToolsCarousel />
                 </div>
             </div>
         </div>

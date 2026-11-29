@@ -32,3 +32,70 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+@keyframes tools-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-tools-marquee {
+  display: flex;
+  width: max-content;
+  animation: tools-marquee 38s linear infinite;
+}
+
+.animate-tools-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes orbit-cw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-ccw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.animate-orbit-cw {
+  animation: orbit-cw 44s linear infinite;
+}
+
+.animate-orbit-ccw {
+  animation: orbit-ccw 60s linear infinite;
+}
+
+.animate-orbit-cw-slow {
+  animation: orbit-cw 80s linear infinite;
+}
+
+.animate-float-slow {
+  animation: float-y 5.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-y 6.5s ease-in-out 1.4s infinite;
+}
