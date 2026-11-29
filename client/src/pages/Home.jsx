@@ -5,7 +5,7 @@ const Home = () => {
     return (
         <div className="w-full min-h-screen bg-black">
             <Navbar />
-            <section className="pt-18">
+            <section className="pt-17">
                 <LandingPage />
 
             </section>

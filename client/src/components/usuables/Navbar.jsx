@@ -61,7 +61,7 @@ const Navbar = () => {
     };
 
     return (
-        <nav className="fixed top-0 left-0 right-0 z-100 backdrop-blur-lg bg-[#0C0C0C]/85 border-b border-[#252525]">
+        <nav className="fixed top-0 left-0 right-0 z-100 backdrop-blur-lg bg-black">
             <div className="px-10 py-4 flex justify-between items-center">
                 <div>
                     <Link
